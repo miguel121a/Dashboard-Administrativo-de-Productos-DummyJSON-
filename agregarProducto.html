@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de un nuevo producto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Registra un nuevo producto</h2>
+    <div class="regresar">
+        <button id="btnRegresar" onclick="window.location.href='index.html'">Regresar</button>
+    </div>    
+    <form id="frmAgregar">
+        <label for="imagen">URL de Imagen: </label>
+        <input type="text" id="imagen" placeholder="https://ejemplo.com/imagen.jpg" required>
+        <label for="">Nombre: </label>
+        <input type="text" name="" id="titulo" required>
+        <label for="">Precio: </label>
+        <input type="number" name="" id="precio" required>
+        <label for="">Categoria: </label>
+        <input type="text" id="categoria" required>
+        <label for="">Stock: </label>
+        <input type="number" name="" id="stock" required>
+        
+        <div class="acciones">
+            <button id="btnCancelar" type="button" onclick="window.location.href = `index.html`">Cancelar</button>
+            <button id="btnGuardar" type="submit">Guardar</button>
+        </div>
+    </form>
+    <script src="agregar.js"></script>
+</body>
+</html>

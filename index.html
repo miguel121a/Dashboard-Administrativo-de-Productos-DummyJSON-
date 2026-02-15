@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2 class="title">ShopMaster</h2>
+    <div class="buscadores">
+        <input type="text" id="inputBus">
+        <button id="btnBuscar">Buscar</button>
+        <button id="btnAgregar" onclick="window.location.href = `agregarProducto.html`">Agregar producto</button>
+    </div>
+    <div class="filtros">
+        <select id="Categoria">
+            <option value="">Todas las categorías</option>
+        </select>
+        <select id="ordenamiento">
+            <option value="">Ordenar por...</option>
+            <option value="title-asc">Título (A-Z)</option>
+            <option value="title-desc">Título (Z-A)</option>
+            <option value="price-asc">Precio (Menor a Mayor)</option>
+            <option value="price-desc">Precio (Mayor a Menor)</option>
+        </select>
+    </div>
+    <main>
+        <table id="tabla">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Imagen</th>
+                    <th>Título</th>
+                    <th>Precio</th>
+                    <th>Categoría</th>
+                    <th>Stock</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="productosBody">
+
+            </tbody>
+        </table>
+    </main>
+    <footer class="paginacion">
+        <button id="btnAnterior" onclick="pagAnterior()">Anterior</button>
+        <span id="infoPag">Pagina 1 de 1</span>
+        <button id="btnSiguiente" onclick="pagSiguiente()">Siguiente</button>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
